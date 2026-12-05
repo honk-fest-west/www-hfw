@@ -8,7 +8,7 @@ id = 'food_team'
 title = 'Food Team'
 description = 'Assist the Food Lead with feeding festival volunteers and performers. There are several roles on the food team with someone in charge of managing the green room during the festival a few people in charge of serving the food and then the pre-festival roles that start in April that will help the Food Lead with meal planning and cooking.'
 
-[[open]]
+[[closed]]
 id = 'general_committee_helpers'
 title = 'General Committee Helpers (Super-Volunteers)'
 description = 'Assist different Committees with specific tasks as needed and with what fits your skill set and desires. This could include assisting the housing coordinator match housing to bands; assisting the marketing lead find calendars to post the event; assisting the outreach team with community notifications; or even just helping out the merch lead prepare t-shirts the week before the festival. It’s a cornucopia of opportunity!'
@@ -21,17 +21,12 @@ description = 'The Social Media Lead is responsible for managing the Facebook pa
 [[open]]
 id = 'fundraising_campaigns_lead'
 title = 'Fundraising Campaigns Lead'
-description = 'This person will lead efforts for our digital fundraising campaigns (GiveBig Giving Tuesday etc.). This is a great opportunity for someone looking for experience in fundraising!'
+description = 'This person will lead efforts for our digital fundraising campaigns (GiveBig, Giving Tuesday, etc.). This is a great opportunity for someone looking for experience in fundraising!'
 
-[[open]]
+[[closed]]
 id = 'community_engagement_coordinator'
 title = 'Community Engagement Coordinator'
 description = 'This person will develop relationships and build strong connections with the community groups business organizations and other community stakeholders around the neighborhoods we serve. This role works under the guidance of the Outreach Lead and will have their own neighborhood focus.'
-
-[[open]]
-id = 'miscellaneous'
-title = 'Miscellaneous'
-description = 'Not sure where you best fit in? Don’t let that stop you from participating in what is sure to be a grandly rewarding experience! Just email '
 
 [[closed]]
 id = 'marketing_lead'
@@ -48,4 +43,19 @@ id = 'festival_volunteer'
 title = 'Festival Volunteer'
 description = 'A festival volunteer will work with the Operations Team to help HONK! Fest West run smoothly. Various positions include Donations/Bucketing, Green Room Security, Greeters, or Dispatch.'
 
+[[open]]
+id = 'external_comms'
+title = 'External Communications Coordinator'
+description = 'The External Communications Coordinator will work with the Graphic Design, Social Media, & Marketing team to ensure deadlines are met with regards to communicating festival information to the public.'
+
+[[open]]
+id = 'grant_writer'
+title = 'Grant Writer'
+description = 'Using existing materials, the Grant Writer will help look for grants, write grant applications, and prepare grant reports.'
+
+
+[[open]]
+id = 'miscellaneous'
+title = 'Miscellaneous'
+description = 'Not sure where you best fit in? Don’t let that stop you from participating in supporting the local arts!'
 
